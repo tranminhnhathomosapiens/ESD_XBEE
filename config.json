@@ -1,0 +1,62 @@
+{
+  "CategoryLength": [
+    8,
+    1,
+    1
+  ],
+  "DevicePosition": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "DevicesIsActive": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "CategoryPosition": [
+    0,
+    8,
+    9
+  ],
+  "CategoriePC": [
+    1,
+    1,
+    1
+  ]
+}
